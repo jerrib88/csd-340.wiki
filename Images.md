@@ -1,1 +1,1 @@
-![The Midnight Library](file:///Users/jerribrim/Documents/HTML%20&%20CSS%20Development/module-4/Images/the-midnight-library.jpeg)
+![The Midnight Library](https://www.ttpbooks.com/uploads/1/3/5/3/135312725/s719410333543123770_p1623_i1_w1694.jpeg)
